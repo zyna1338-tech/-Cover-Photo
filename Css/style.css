@@ -1,0 +1,36 @@
+.home{
+    background-image: url(../img/WhatsApp\ Image\ 2026-01-29\ at\ 4.15.58\ AM.jpeg);
+    background-position: center center;
+    background-size: cover;
+    height: 100vh;
+    color: white;
+}
+.home1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0,0,0,0.3 );
+    width: 100%;
+    height: 100%;
+}
+.home2 h2::after{
+    content: "|";
+    animation-name: zaen ;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+}
+@keyframes zaen {
+    0%{content: "|";}
+    10%{content: "C|";}
+    20%{content: "Co|";}
+    30%{content: "Cov|";}
+    40%{content: "Cove|";}
+    50%{content: "Cover|";}
+    60%{content: "Cove|";}
+    70%{content: "Cov|";}
+    80%{content: "Co|";}
+    90%{content: "C|";}
+    100%{content: "|";}
+
+}
+
